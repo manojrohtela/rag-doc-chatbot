@@ -1,0 +1,10 @@
+Introduction to Machine Learning
+
+Machine learning is a subset of artificial intelligence that focuses on the development of algorithms and statistical models that enable computer systems to improve their performance on a specific task through experience. Unlike traditional programming, where explicit instructions are provided, machine learning systems learn patterns from data.
+
+There are three main types of machine learning:
+1. Supervised Learning: The algorithm learns from labeled training data
+2. Unsupervised Learning: The algorithm finds patterns in unlabeled data
+3. Reinforcement Learning: The algorithm learns through interaction with an environment
+
+Machine learning has applications in various domains including natural language processing, computer vision, recommendation systems, and predictive analytics.
